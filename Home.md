@@ -1,5 +1,3 @@
-# Welcome to the SafePaste Wiki 🛡️
-
 SafePaste is a client-side security layer designed to prevent Data Exfiltration to LLMs. This wiki contains technical details on our detection engine, privacy architecture, and contribution guidelines.
 
 ## How it Works: The "Privacy Firewall"
