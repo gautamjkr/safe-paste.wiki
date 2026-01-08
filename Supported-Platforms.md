@@ -1,5 +1,3 @@
-# Supported Platforms
-
 SafePaste targets the DOM structures of specific AI providers to ensure seamless text injection.
 
 ### Officially Supported
