@@ -1,5 +1,3 @@
-# Security & Privacy Policy
-
 SafePaste was built on the principle that **your data should never leave your RAM.**
 
 ### 1. Data Residency
